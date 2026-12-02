@@ -1,35 +1,23 @@
 [
   {
-    "name": "MacBook Proled XDR 14\"",
-    "description": "Latest release from Apple with M5 Pro chip!",
-    "location": "Apple Stores",
-    "owner": "Cupertino..."
+    "id": "kb-chromium",
+    "name": "Keyboard-chromium",
+    "location": "Room 101",
+    "description": "Wireless keyboard",
+    "owner": "admin@example.com"
   },
   {
-    "name": "MacBook Proled XDR 16\"",
-    "description": "Latest release from Apple with M5 Max chip!",
-    "location": "Apple Stores",
-    "owner": "Cupertino..."
+    "id": "mn-chromium",
+    "name": "Updated Monitor-chromium",
+    "location": "Room 102",
+    "description": "HP 32 inch Monitor",
+    "owner": "admin@example.com"
   },
   {
-    "name": "API Test",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1796175735983553"
-  },
-  {
-    "name": "API Test",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1796175755083112"
-  },
-  {
-    "name": "API Updated",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1796175769501806"
+    "name": "Projector-chromium",
+    "location": "Room 101",
+    "description": "HD Projector",
+    "owner": "admin@example.com",
+    "id": "1796176673007784"
   }
 ]
